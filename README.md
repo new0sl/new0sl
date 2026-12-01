@@ -1,16 +1,26 @@
-## Hi there 👋
+# Привет, я Никита 👋
 
-<!--
-**new0sl/new0sl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Системный администратор Linux из Москвы. Мне интересна инфраструктура под нагрузкой: как держать много соединений, где у сервера узкое место и как переехать на другой сервер, ничего не потеряв.
 
-Here are some ideas to get you started:
+## Опыт
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **3,5 года** обслуживал распределённую систему на 5 Linux-серверах: более 100 000 одновременных WebSocket и TCP-сессий, PostgreSQL
+- Нашёл и устранил причину циклических обрывов соединений: лимиты файловых дескрипторов, `max_connections`, перенос нагрузки
+- Сократил развёртывание нового сервера с 3-4 часов до 30 минут благодаря пошаговому регламенту
+- **3 года** собирал и обслуживал GPU-фермы: более 600 сборок, ни одного возврата по гарантии
+
+## Проекты
+
+| Проект | Описание |
+|---|---|
+| [server-setup](https://github.com/new0sl/server-setup) | Скрипты и регламент развёртывания Linux-сервера под большое число соединений: лимиты, PostgreSQL, бэкапы, миграции |
+| [textkit](https://github.com/new0sl/textkit) | CLI-утилита на Python для обработки выгрузок: CSV, логи, списки `ключ:значение` |
+
+## Стек
+
+`Linux (Ubuntu, Debian)` `Bash` `Python` `PostgreSQL` `SQLite` `SSH` `systemd` `TCP / WebSocket / HTTP`
+
+
+## Контакты
+
+Telegram: [@new9sl](https://t.me/new9sl)
