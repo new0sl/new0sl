@@ -15,7 +15,7 @@
 |---|---|
 | [server-setup](https://github.com/new0sl/server-setup) | Скрипты и регламент развёртывания Linux-сервера под большое число соединений: лимиты, PostgreSQL, бэкапы, миграции |
 | [textkit](https://github.com/new0sl/textkit) | CLI-утилита на Python для обработки выгрузок: CSV, логи, списки `ключ:значение` |
-| [wave-on-graphs]([https://github.com/new0sl/wave-on-graphs]) | Численное решение волнового уравнения на графах методом конечных разностей: явная, неявная схемы и Кранка-Николсона с GUI на Python |
+| [wave-on-graphs](https://github.com/new0sl/wave-on-graphs) | Численное решение волнового уравнения на графах методом конечных разностей: явная, неявная схемы и Кранка-Николсона с GUI на Python |
 
 
 ## Стек
